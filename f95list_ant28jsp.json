@@ -31285,7 +31285,6 @@
     "videoUrl": "",
     "discordlink": "https://discord.com/channels/1278373830624149524/1566865583327281254/1566865583327281254",
     "discordExclusive": "non défini",
-    "translation": "https://mega.nz/file/udtyRKoC#pTgx3Mb9IlqY1-qXTLl_saTxRqZ_LhaMU28-udS_rl0",
     "translationType": "automatique",
     "translationsExtra": [],
     "translationsArchive": "",
@@ -31293,8 +31292,12 @@
     "notes": "",
     "f95Info": {},
     "createdAtDateTime": "2021-02-24T17:40:03+0100",
-    "updatedAtDateTime": "2021-11-07T18:11:54+0100",
+    "updatedAtDateTime": "2026-12-06T13:52:55+0100",
     "createdAtLocal": "2026-11-07 22:33:43",
-    "updatedAtLocal": "2026-11-07 22:33:43"
+    "updatedAtLocal": "2026-12-12 11:46:32",
+    "translation": "https://mega.nz/file/udtyRKoC#pTgx3Mb9IlqY1-qXTLl_saTxRqZ_LhaMU28-udS_rl0",
+    "translationTitle": "Version 0.2",
+    "translation2": "https://mega.nz/file/udtyRKoC#pTgx3Mb9IlqY1-qXTLl_saTxRqZ_LhaMU28-udS_rl0",
+    "translation2Title": "Version Final"
   }
 ]
